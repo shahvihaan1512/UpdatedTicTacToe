@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <audio id="Click" src="click-sound.wav"></audio>
+    <audio id="background-music" src="mixkit-serene-view-443.mp3"></audio>
+    <audio id="win-music" src="orchestral-win-331233.mp3"></audio>
+    <div id="main-content">
+        <div id="player-names">
+            <input type="text" id="player1-name" placeholder="Enter Player 1 Name (O)" required />
+            <input type="text" id="player2-name" placeholder="Enter Player 2 Name (X)" required />
+            <button id="start-game-btn">Start Game</button>
+        </div>
+
+        <main id="game-area" class="hide">
+            <h1>Tic Tac Toe</h1>
+            <div id="turn">It is O's Turn</div>
+            <div class="msg-container hide">
+                <p id="msg">Congratulations, Player1 wins the game!</p>
+            </div>
+            <div id="scoreboard">
+                <span id="player1-score">Player 1 (O): 0</span>
+                <span id="player2-score">Player 2 (X): 0</span>
+            </div>
+
+            <div class="container">
+                <div class="game">
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                </div>
+            </div>
+            <button id="reset-score-btn">Reset Scores</button>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <button id="reset-btn">Reset Game</button>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <button id="new-btn">New Game</button>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <button id="change-names-btn">Change Player Names</button>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <select id="theme-selector">
+                <option value="theme-blue">Blue Theme</option>
+                <option value="theme-purple">Purple Theme</option>
+                <option value="theme-green">Green Theme</option>
+                <option value="theme-orange">Orange Theme</option>
+                <option value="theme-red">Red Theme</option>
+                <option value="theme-black">Black Theme</option>
+            </select>
+        </main>
+    </div>
+
+    <div id="about-the-author">
+        <p id="About-Me">About me:-</p>
+        <p id="Info-info">I am an 11 year boy who is enthusiastic about maths, reading and coding.</p>
+        <p id="HugeThanks">Huge thanks to <b>Aashish Sir</b> in helping me make this project.. Credits to <b>Shradhha Didi</b> from Apna College.</p>
+        <p id="Enjoy">Enjoy the game!!</p>
+        <p id="completion">Completed on 13/09/25.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

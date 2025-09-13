@@ -1,0 +1,277 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Default Blue Theme Variables */
+:root {
+    --bg-color: #558284;
+    --text-color: #191913;
+    --button-bg: #191913;
+    --button-color: #ffffff;
+    --box-bg: #ffffc7;
+    --box-text-color: #b0413e;
+    --turn-bg: #37474f;
+    --turn-color: #ffffff;
+    --about-bg: #406366;
+    --about-text-color: #ecf0f1;
+    --highlight-color: #FFD700;
+}
+
+/* Purple Theme */
+body.theme-purple {
+    --bg-color: #6a4c93;
+    --text-color: #f3e9ff;
+    --button-bg: #311b92;
+    --button-color: #e1bee7;
+    --box-bg: #d1c4e9;
+    --box-text-color: #4a148c;
+    --turn-bg: #512da8;
+    --turn-color: #ede7f6;
+    --about-bg: #4527a0;
+    --about-text-color: #d1c4e9;
+    --highlight-color: #ce93d8;
+}
+
+/* Green Theme */
+/* Green Theme */
+body.theme-green {
+    --bg-color: #388E3C;
+    --text-color: #E8F5E9;
+    --button-bg: #2E7D32;
+    --button-color: #E8F5E9;
+    --box-bg: #A5D6A7;
+    --box-text-color: #1B5E20;
+    --turn-bg: #66BB6A;
+    --turn-color: #ffffff;
+    --about-bg: #2E7D32;
+    --about-text-color: #E8F5E9;
+    --highlight-color: #81C784;
+}
+
+body.theme-orange {
+    --bg-color: #F57C00;
+    --text-color: #FFF3E0;
+    --button-bg: #EF6C00;
+    --button-color: #FFF3E0;
+    --box-bg: #FFCC80;
+    --box-text-color: #E65100;
+    --turn-bg: #FFA726;
+    --turn-color: #ffffff;
+    --about-bg: #EF6C00;
+    --about-text-color: #FFF3E0;
+    --highlight-color: #FFB74D;
+}
+
+body.theme-red {
+    --bg-color: #C62828;
+    --text-color: #FFEBEE;
+    --button-bg: #B71C1C;
+    --button-color: #FFEBEE;
+    --box-bg: #EF9A9A;
+    --box-text-color: #B71C1C;
+    --turn-bg: #E57373;
+    --turn-color: #ffffff;
+    --about-bg: #B71C1C;
+    --about-text-color: #FFEBEE;
+    --highlight-color: #EF5350;
+}
+
+/* Black Theme */
+body.theme-black {
+    --bg-color: #212121;
+    --text-color: #ffffff;
+    --button-bg: #424242;
+    --button-color: #ffffff;
+    --box-bg: #616161;
+    --box-text-color: #FFEB3B;
+    --turn-bg: #757575;
+    --turn-color: #ffffff;
+    --about-bg: #424242;
+    --about-text-color: #ffffff;
+    --highlight-color: #BDBDBD;
+}
+
+
+/* Apply variables */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+#main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#player-names {
+    margin-bottom: 20px;
+}
+
+#player-names input {
+    padding: 0.75rem;
+    font-size: 1rem;
+    margin: 0 10px;
+    border-radius: 0.5rem;
+    border: none;
+    background-color: var(--box-bg);
+    color: var(--text-color);
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+#player-names button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    background-color: var(--button-bg);
+    color: var(--button-color);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+h1 {
+    font-weight: 700;
+    color: var(--highlight-color);
+    margin-top: 5px;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    animation: subtlePulse 3s infinite alternate ease-in-out;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+#player-names, #game-area {
+    flex-grow: 1;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.1);
+    font-size: 8vmin;
+    color: var(--box-text-color);
+    background-color: var(--box-bg);
+    transition: background-color 0.5s ease, color 0.5s ease;
+    cursor: pointer;
+}
+
+#reset-btn, #new-btn, #change-names-btn, #reset-score-btn {
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: var(--button-bg);
+    color: var(--button-color);
+    border-radius: 1rem;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#msg {
+    color: var(--highlight-color);
+    text-align: none;
+    font-size: 4vmin;
+    font-weight: 900;
+    text-align: center;
+}
+
+.msg-container {
+    height: 10vmin;
+}
+
+.hide {
+    display: none;
+}
+
+#about-the-author {
+    width: 100%;
+    background-color: var(--about-bg);
+    color: var(--about-text-color);
+    text-align: center;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.4);
+    font-family: 'Arial', sans-serif;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+#about-the-author p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+#about-the-author b {
+    color: var(--highlight-color);
+}
+
+#turn {
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--turn-color);
+    background-color: var(--turn-bg);
+    padding: 8px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    letter-spacing: 0.5px;
+    position: relative;
+    margin: 20px auto;
+    text-align: center;
+    width: fit-content;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Theme Selector styling */
+#theme-selector {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    margin: 10px;
+    border-radius: 0.5rem;
+    border: none;
+    background-color: var(--button-bg);
+    color: var(--button-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* subtle animation */
+@keyframes subtlePulse {
+    0% { opacity: 1; }
+    100% { opacity: 0.7; }
+}
+
+#scoreboard {
+  display: flex;
+  justify-content: center;  /* centers horizontally */
+  align-items: center;      /* centers vertically */
+  gap: 2rem;                /* space between the two scores */
+  margin: 20px 0;           /* some vertical margin */
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffd700;           /* example color */
+}
+
